@@ -1,0 +1,6 @@
+{
+  "name": "Eldorado - G2G Gaming Marketplace",
+  "description": "A high-performance C2C and B2C gaming digital asset marketplace specializing in in-game accounts, virtual currencies, rare items, boosting services, secure escrow transactions, and a robust dispute resolution administration portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
